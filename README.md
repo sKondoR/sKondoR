@@ -2,7 +2,7 @@
 
 Frontend-разработчик и дизайнер. 15+ лет во фронтенде, из них 11 лет в EPAM на позиции Senior Software Engineer. Пишу в основном на React, Next.js и TypeScript.
 
-Последний год пишу код вместе с ИИ-агентами и встраиваю ИИ в сайты и приложения.
+Последний пару лет пишу код вместе с ИИ-агентами и встраиваю ИИ в сайты и приложения.
 
 <a href="https://t.me/sergeykondrashin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-60d4e8dd-dark.svg"><img src="assets/s-60d4e8dd-light.svg" alt="Telegram" hspace="10"></picture></a> <a href="mailto:kondor85@mail.ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-2498e539-dark.svg"><img src="assets/s-2498e539-light.svg" alt="kondor85@mail.ru" hspace="10"></picture></a> <a href="mailto:sergey.kondrashin85@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-391512d5-dark.svg"><img src="assets/s-391512d5-light.svg" alt="sergey.kondrashin85@gmail.com" hspace="10"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-a3d5f184-dark.svg"><img src="assets/s-a3d5f184-light.svg" alt="Санкт-Петербург" hspace="10"></picture>
 

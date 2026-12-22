@@ -1,6 +1,6 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-5d41402a-dark.svg"><img src="assets/s-5d41402a-light.svg" alt="Привет, я Сергей"></picture></h2>
 
-Frontend-разработчик и дизайнер. 15+ лет во фронтенде, из них 11 лет в EPAM на позиции Senior Software Engineer. Пишу в основном на React, Next.js и TypeScript.
+Fullstack-разработчик и дизайнер. 15+ лет во фронтенде, из них 11 лет в EPAM на позиции Senior Software Engineer. Пишу в основном на React, Next.js и TypeScript.
 
 Последний пару лет пишу код вместе с ИИ-агентами и встраиваю ИИ в сайты и приложения.
 
